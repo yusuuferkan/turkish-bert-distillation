@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+hf/
+runs/
+data/
+*.safetensors
+*.pt
+*.bin
+.DS_Store
+*.log
