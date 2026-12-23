@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tbkd"
+version = "0.1.0"
+description = "Distilling a Turkish BERT offensive-language classifier into smaller students"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.1", "transformers>=4.40", "huggingface_hub>=0.20", "pyarrow>=12"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7"]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["tbkd"]
